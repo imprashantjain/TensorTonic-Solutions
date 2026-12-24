@@ -47,6 +47,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Target Encoding | Encode each categorical value with the mean target observed for its category while preserving row order. | https://www.tensortonic.com/problems/target-encoding |
 | Implement z-Score Standardization | Standardize NumPy features to zero mean and unit variance with explicit handling for constant columns. | https://www.tensortonic.com/problems/zscore-standardization |
 | Decode Predicted Offsets into Boxes |  | https://www.tensortonic.com/projects/detector-back-half/det-decode-boxes |
+| Label Anchors as Positive, Background, or Ignored |  | https://www.tensortonic.com/projects/detector-back-half/det-match-anchors |
 | Compute an IoU Matrix in Any Box Format |  | https://www.tensortonic.com/projects/detector-back-half/det-pairwise-iou |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/jainprashant306)
